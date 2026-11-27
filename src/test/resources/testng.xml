@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParaBank QA Automation Suite" parallel="classes" thread-count="3" verbose="1">
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+        <listener class-name="listeners.RetryAnnotationTransformer"/>
+    </listeners>
+
+    <test name="ParaBank UI and API Regression">
+        <classes>
+            <class name="tests.RegisterTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.OpenNewAccountTest"/>
+            <class name="tests.TransferFundsTest"/>
+            <class name="tests.BillPayTest"/>
+            <class name="tests.RequestLoanTest"/>
+            <class name="tests.LogoutTest"/>
+            <class name="tests.ParaBankApiTest"/>
+        </classes>
+    </test>
+</suite>

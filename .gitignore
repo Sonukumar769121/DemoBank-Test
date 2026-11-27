@@ -1,0 +1,14 @@
+# Maven build outputs
+target/
+
+# Eclipse / IDE files
+.classpath
+.project
+.settings/
+*.iml
+.idea/
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+~$*
